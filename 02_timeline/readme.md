@@ -1,0 +1,20 @@
+# Timeline
+
+### Two days before chromosome counting
+* Source the plants
+* Start preparing Schiff's reagent if needed
+
+### One day before chromosome counting
+* Put the plants in the fridge (should be in the fridge for ~24 hours before karyotyping)
+* Filter the Schiff's reagent
+
+### Day of chromsome counting
+* Make Farmer's solution if needed
+* Carry out the main protocol
+* Image the slides
+
+Putting the plants in the fridge for a period of time helps to arrest cells in metaphase, and is a safer alternative to using colchicine.  
+It would probably be OK to filter the Schiff's reagent the same day as karyotyping.  
+The entire staining and imaging protocol will take most of a day, but there are gaps in between stages.  
+The slides might be able to be imaged the day after preparation if sealed well with nail varnish.
+
