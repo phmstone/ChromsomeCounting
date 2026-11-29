@@ -2,7 +2,7 @@
 
 ### Chemicals
 * Basic fuchsin (can order this from ThermoFisher or similar)
-* Potassium metabisulfite (can buy this in winemaking or brewing shops)
+* Potassium metabisulfite (can buy this in winemaking or brewing shops, sometimes sold as Campden tablets)
 * Fine activated charcoal (can buy this in health food/bulk/soap making type shops)
 * 5N hydrochloric acid
 * Glacial acetic acid
