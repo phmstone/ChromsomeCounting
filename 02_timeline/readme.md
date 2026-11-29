@@ -13,6 +13,7 @@
 * Carry out the main protocol
 * Image the slides
 
+### Notes
 Putting the plants in the fridge for a period of time helps to arrest cells in metaphase, and is a safer alternative to using colchicine.  
 It would probably be OK to filter the Schiff's reagent the same day as karyotyping.  
 The entire staining and imaging protocol will take most of a day, but there are gaps in between stages.  
