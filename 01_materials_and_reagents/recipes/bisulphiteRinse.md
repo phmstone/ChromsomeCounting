@@ -1,6 +1,6 @@
 # Busulphite rinse 
 
-Also known as SO2 water, this is used to stain the chromosomes.  
+Also known as SO<sub>2</sub> water, this is used to stain the chromosomes.  
 This makes 100 ml.
 
 ### Preparation
