@@ -8,7 +8,7 @@ It's worked OK for me, but results vary by plants. _Allium_ species have very bi
 2. Place the roots in Farmer's solution for at least 15 minutes.
 3. Wash the roots in 2–3 changes of water.
 4. Hydrolyse the roots in 5N HCl for 30–50 minutes, agitating occasionally.
-5. Wash in water to remove the acid
+5. Wash in water to remove the acid.
 6. Place the roots in Schiff's reagent for 30–60 minutes (or up to 3 hours), and keep the bottle/jar sealed.
 7. Move the roots to tap water, and rinse several times for 5-10 minutes each time. Using tap water can apparently intensify the stain at this stage, but I don't know why.
 8. Wash the roots in 3 changes of SO<sub>2</sub> water for 5 minutes each time.
