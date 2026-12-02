@@ -13,4 +13,4 @@ This recipe makes 200 ml, which is more than enough. Consider producing smaller 
 7. Filter the solution, it should be pale yellow or "straw coloured" and completely translucent. If there is charcoal residue then filter the solution again.
 
 ### Storage
-Keep in a fridge away from light (wrap the bottle in foil, but the frige should be pretty dark). I'm unclear on how well it lasts, but if it starts to look pinkish rather than straw-coloured then make a new batch.
+Keep in a fridge away from light (wrap the bottle in foil, but the frige should be pretty dark). I'm unclear on how well it lasts, but if it starts to look pinkish rather than straw-coloured then make a new batch. I've successfully used five year old Schiff's reagent.
