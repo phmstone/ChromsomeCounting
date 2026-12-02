@@ -1,7 +1,7 @@
 # Chromsome staining
 
 This is the cold hydrolysis variant of the Feulgen squash technique.  
-It's worked OK for me, but results vary by plants. _Allium_ species have very big chromosomes, so it is worth including one as a positive control
+It's worked OK for me, but results vary by plants. _Allium_ species have very big chromosomes, so it is worth including one as a positive control.
 
 ### Protocol
 1. Cut 1–2 cm off the ends of the roots and clean them.
