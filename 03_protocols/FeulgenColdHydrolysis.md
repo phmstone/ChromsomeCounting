@@ -17,3 +17,8 @@ It's worked OK for me, but results vary by plants. _Allium_ species have very bi
 11. Place a cover slip over the root tips, and squash the roots down by firmly pressing down with both thumbs.
 12. Heat the slide gently by passing it over the flame of a spirit lamp (I think this is optional).
 13. Examine the slide under a microscope. Seal the slide with nail varnish, as the acetic acid can dry out quickly.
+
+### Notes
+* This takes minimum four hours.
+* If the plants have small chromosomes, the SO<sub>2</sub> water rinse (step 7) is optional.
+* Additional softening using enzymes can be carried out in between steps 9 and 10.
