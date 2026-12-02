@@ -18,6 +18,7 @@
 ### Glassware and tools
 * Conical flask for mixing reagents in
 * Measuring cylinders for measuring reagents
+* Glass bottles for storing reagents and chemical waste
 * Funnels
 * Dark bottle (or foil wrapped) to store Schiff's reagent in
 * Tiny jars for bathing root tips (one jar per species/replicate)
