@@ -13,7 +13,7 @@ _Allium_ species have very big chromosomes, so it is worth including one as a po
 7. Move the roots to tap water, and rinse several times for 5-10 minutes each time. Using tap water can apparently intensify the stain at this stage, but I don't know why.
 8. Wash the roots in 3 changes of SO<sub>2</sub> water for 5 minutes each time.
 9. Rinse the roots in several changes of distilled water, and keep them in the distilled water.
-10. Place the root on a slide and dissect out the apical meristematic region of the root tip. Break it up a bit and sprad the tissue around a little. Apply a small amount of 45% acetic acid.
+10. Place the root on a slide and dissect out the apical meristematic region of the root tip. Break it up a bit and spread the tissue around a little. Apply a small amount of 45% acetic acid.
 11. Place a cover slip over the root tips, and squash the roots down by firmly pressing down with both thumbs.
 12. Heat the slide gently by passing it over the flame of a spirit lamp (I think this is optional).
 13. Examine the slide under a microscope. Seal the slide with nail varnish, as the acetic acid can dry out quickly.
