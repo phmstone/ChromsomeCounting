@@ -15,6 +15,10 @@
 * Glass slides
 * Coverslips
 
+### Enzymes
+* Cellulase (sell in LSI stores)
+* Pectinase (I ordered from MilliporeSigma)
+
 ### Glassware and tools
 * Conical flask for mixing reagents in
 * Measuring cylinders for measuring reagents
