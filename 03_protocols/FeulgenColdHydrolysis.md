@@ -21,4 +21,4 @@ _Allium_ species have very big chromosomes, so it is worth including one as a po
 ### Notes
 * This takes minimum four hours.
 * If the plants have small chromosomes, the SO<sub>2</sub> water rinse (step 7) is optional.
-* Additional softening using enzymes can be carried out in between steps 9 and 10.
+* Additional softening using [enzymes](https://github.com/phmstone/ChromsomeCounting/blob/main/01_materials_and_reagents/recipes/Enzymes.md) can be carried out in between steps 9 and 10.
